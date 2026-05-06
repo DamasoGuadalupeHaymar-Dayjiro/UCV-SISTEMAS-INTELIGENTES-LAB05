@@ -1,4 +1,3 @@
-````md
 # UCV - Sistemas Inteligentes - Laboratorio 05
 
 ## Sistema de análisis estadístico de imágenes con FastAPI y OpenCV
