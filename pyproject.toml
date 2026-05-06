@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "lab5_metrics"
+version = "0.1.0"
+description = "Sistema de análisis estadístico de imágenes + métricas vía API"
+authors = [
+    "DamasoGuadalupeHaymar-Dayjiro <hadamasog@ucvvirtual.edu.pe>"
+]
+readme = "README.md"
+packages = [
+    { include = "lab5_metrics", from = "src" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "*"
+matplotlib = "*"
+opencv-python = "*"
+fastapi = "*"
+uvicorn = "*"
+python-multipart = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

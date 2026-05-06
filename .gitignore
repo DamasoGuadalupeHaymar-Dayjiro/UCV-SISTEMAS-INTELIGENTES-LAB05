@@ -1,0 +1,50 @@
+# =========================
+# Poetry / Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Entorno virtual (Poetry)
+.venv/
+venv/
+env/
+
+# =========================
+# Dependencias y build
+# =========================
+dist/
+build/
+*.egg-info/
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Datos del proyecto
+# =========================
+data/*.jpg
+data/*.png
+data/*.jpeg
+data/*.bmp
+
+# (opcional) si quieres ignorar todo data menos carpeta
+# data/
